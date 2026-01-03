@@ -1,0 +1,18 @@
+[
+    {
+        "target": "https://lakshya.ganjam360.com/",
+        "http_status": 200,
+        "HTTPServer": "cloudflare",
+        "IP": "104.21.6.187",
+        "UncommonHeaders": [
+            "nel,access-control-allow-origin,access-control-allow-credentials,report-to,cf-cache-status,cf-ray,alt-svc"
+        ],
+        "X_Frame_Options": null,
+        "X_Powered_By": [
+            "Express"
+        ],
+        "MetaGenerator": null,
+        "Title": null,
+        "X_XSS_Protection": null
+    }
+]

@@ -1,0 +1,421 @@
+{
+    "udp_service_os_light": {
+        "scan_type": "udp_service_os_light",
+        "hosts": [
+            {
+                "address": "104.21.6.187",
+                "hostname": null,
+                "ports": [
+                    {
+                        "portid": "53",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "domain",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "67",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "dhcps",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "68",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "dhcpc",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "123",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "ntp",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "137",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "netbios-ns",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "138",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "netbios-dgm",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "139",
+                        "protocol": "udp",
+                        "state": "open|filtered",
+                        "service": "netbios-ssn",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    }
+                ],
+                "os_details": "Tibbo DS10xx serial controller, V3.34",
+                "os_classes": [
+                    {
+                        "type": "power-device",
+                        "vendor": "APC",
+                        "osfamily": "embedded",
+                        "osgen": null,
+                        "accuracy": "94",
+                        "cpe": null
+                    },
+                    {
+                        "type": "firewall",
+                        "vendor": "Cisco",
+                        "osfamily": "ASA",
+                        "osgen": "9.X",
+                        "accuracy": "94",
+                        "cpe": null
+                    },
+                    {
+                        "type": "WAP",
+                        "vendor": "Cisco",
+                        "osfamily": "embedded",
+                        "osgen": null,
+                        "accuracy": "94",
+                        "cpe": null
+                    },
+                    {
+                        "type": "router",
+                        "vendor": "Synology",
+                        "osfamily": "embedded",
+                        "osgen": null,
+                        "accuracy": "94",
+                        "cpe": null
+                    },
+                    {
+                        "type": "general purpose",
+                        "vendor": "Microsoft",
+                        "osfamily": "Windows",
+                        "osgen": "2000",
+                        "accuracy": "93",
+                        "cpe": null
+                    },
+                    {
+                        "type": "general purpose",
+                        "vendor": "Microsoft",
+                        "osfamily": "Windows",
+                        "osgen": "2003",
+                        "accuracy": "93",
+                        "cpe": null
+                    },
+                    {
+                        "type": "general purpose",
+                        "vendor": "ETH Zurich",
+                        "osfamily": "Bluebottle",
+                        "osgen": null,
+                        "accuracy": "87",
+                        "cpe": null
+                    },
+                    {
+                        "type": "specialized",
+                        "vendor": "Tibbo",
+                        "osfamily": "embedded",
+                        "osgen": null,
+                        "accuracy": "86",
+                        "cpe": null
+                    }
+                ],
+                "scripts": {}
+            }
+        ]
+    },
+    "tcp_service_os_light": {
+        "scan_type": "tcp_service_os_light",
+        "hosts": [
+            {
+                "address": "104.21.6.187",
+                "hostname": null,
+                "ports": [
+                    {
+                        "portid": "20",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "ftp-data",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "21",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "ftp",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "22",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "ssh",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "23",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "telnet",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "25",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "smtp",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "53",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "domain",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "67",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "dhcps",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "68",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "dhcpc",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "80",
+                        "protocol": "tcp",
+                        "state": "open",
+                        "service": "http",
+                        "version": null,
+                        "reason": "syn-ack",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "110",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "pop3",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "119",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "nntp",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "137",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "netbios-ns",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "138",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "netbios-dgm",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "139",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "netbios-ssn",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "443",
+                        "protocol": "tcp",
+                        "state": "open",
+                        "service": "https",
+                        "version": null,
+                        "reason": "syn-ack",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "445",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "microsoft-ds",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "3389",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "ms-wbt-server",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "8080",
+                        "protocol": "tcp",
+                        "state": "open",
+                        "service": "http",
+                        "version": null,
+                        "reason": "syn-ack",
+                        "cipher_details": []
+                    }
+                ],
+                "os_details": null,
+                "os_classes": [],
+                "scripts": {}
+            }
+        ]
+    },
+    "ip_protocol_light": {
+        "scan_type": "ip_protocol_light",
+        "hosts": [
+            {
+                "address": "104.21.6.187",
+                "hostname": null,
+                "ports": [
+                    {
+                        "portid": "1",
+                        "protocol": "ip",
+                        "state": "open",
+                        "service": "icmp",
+                        "version": null,
+                        "reason": "echo-reply",
+                        "cipher_details": []
+                    },
+                    {
+                        "portid": "6",
+                        "protocol": "ip",
+                        "state": "open",
+                        "service": "tcp",
+                        "version": null,
+                        "reason": "proto-response",
+                        "cipher_details": []
+                    }
+                ],
+                "os_details": null,
+                "os_classes": [],
+                "scripts": {}
+            }
+        ]
+    },
+    "ssh_auth_methods_light": {
+        "scan_type": "ssh_auth_methods_light",
+        "hosts": [
+            {
+                "address": "104.21.6.187",
+                "hostname": null,
+                "ports": [
+                    {
+                        "portid": "22",
+                        "protocol": "tcp",
+                        "state": "filtered",
+                        "service": "ssh",
+                        "version": null,
+                        "reason": "no-response",
+                        "cipher_details": []
+                    }
+                ],
+                "os_details": null,
+                "os_classes": [],
+                "scripts": {}
+            }
+        ]
+    },
+    "ssl_enum_ciphers_light": {
+        "scan_type": "ssl_enum_ciphers_light",
+        "hosts": [
+            {
+                "address": "104.21.6.187",
+                "hostname": null,
+                "ports": [
+                    {
+                        "portid": "443",
+                        "protocol": "tcp",
+                        "state": "open",
+                        "service": "https",
+                        "version": null,
+                        "reason": "syn-ack",
+                        "cipher_details": []
+                    }
+                ],
+                "os_details": null,
+                "os_classes": [],
+                "scripts": {}
+            }
+        ]
+    },
+    "http_enum_light": {
+        "scan_type": "http_enum_light",
+        "hosts": [
+            {
+                "address": "104.21.6.187",
+                "hostname": null,
+                "ports": [
+                    {
+                        "portid": "80",
+                        "protocol": "tcp",
+                        "state": "open",
+                        "service": "http",
+                        "version": null,
+                        "reason": "syn-ack",
+                        "cipher_details": []
+                    }
+                ],
+                "os_details": null,
+                "os_classes": [],
+                "scripts": {}
+            }
+        ]
+    }
+}

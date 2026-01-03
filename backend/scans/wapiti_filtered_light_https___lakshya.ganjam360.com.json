@@ -1,0 +1,17 @@
+[
+    {
+        "info": "CSP is not set"
+    },
+    {
+        "info": "X-Frame-Options is not set"
+    },
+    {
+        "info": "X-XSS-Protection is not set"
+    },
+    {
+        "info": "X-Content-Type-Options is not set"
+    },
+    {
+        "info": "Strict-Transport-Security is not set"
+    }
+]

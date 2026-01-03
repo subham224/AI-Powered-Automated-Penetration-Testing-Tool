@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Mon Dec 29 20:28:24 2025 as: /usr/lib/nmap/nmap -&#45;privileged -&#45;script http-enum -p 80 -&#45;max-retries 3 -iL scans/targets.txt -oX scans/nmap6_http_enum_light.xml -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -&#45;script http-enum -p 80 -&#45;max-retries 3 -iL scans/targets.txt -oX scans/nmap6_http_enum_light.xml" start="1767020304" startstr="Mon Dec 29 20:28:24 2025" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="80"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="104.21.6.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1767020305" endtime="1767021122"><status state="up" reason="reset" reason_ttl="251"/>
+<address addr="104.21.6.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="51"/><service name="http" method="table" conf="3"/></port>
+</ports>
+<times srtt="72230" rttvar="74386" to="369774"/>
+</host>
+<runstats><finished time="1767021122" timestr="Mon Dec 29 20:42:02 2025" summary="Nmap done at Mon Dec 29 20:42:02 2025; 1 IP address (1 host up) scanned in 817.81 seconds" elapsed="817.81" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

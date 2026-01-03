@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Mon Dec 29 20:25:43 2025 as: /usr/lib/nmap/nmap -&#45;privileged -p 53,67,68,123,137,138,139 -sU -sV -O -&#45;max-retries 3 -iL scans/targets.txt -oX scans/nmap1_udp_svc_os_light.xml -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -p 53,67,68,123,137,138,139 -sU -sV -O -&#45;max-retries 3 -iL scans/targets.txt -oX scans/nmap1_udp_svc_os_light.xml" start="1767020143" startstr="Mon Dec 29 20:25:43 2025" version="7.95" xmloutputversion="1.05">
+<scaninfo type="udp" protocol="udp" numservices="7" services="53,67-68,123,137-139"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="104.21.6.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1767020144" endtime="1767020263"><status state="up" reason="reset" reason_ttl="251"/>
+<address addr="104.21.6.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="udp" portid="53"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="domain" method="table" conf="3"/></port>
+<port protocol="udp" portid="67"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="dhcps" method="table" conf="3"/></port>
+<port protocol="udp" portid="68"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="dhcpc" method="table" conf="3"/></port>
+<port protocol="udp" portid="123"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="ntp" method="table" conf="3"/></port>
+<port protocol="udp" portid="137"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="netbios-ns" method="table" conf="3"/></port>
+<port protocol="udp" portid="138"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="netbios-dgm" method="table" conf="3"/></port>
+<port protocol="udp" portid="139"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="netbios-ssn" method="table" conf="3"/></port>
+</ports>
+<os><osmatch name="APC Network Management Card 3" accuracy="94" line="3338">
+<osclass type="power-device" vendor="APC" osfamily="embedded" accuracy="94"/>
+</osmatch>
+<osmatch name="Cisco Adaptive Security Appliance (ASA 9.2)" accuracy="94" line="14871">
+<osclass type="firewall" vendor="Cisco" osfamily="ASA" osgen="9.X" accuracy="94"><cpe>cpe:/o:cisco:asa:9.2</cpe></osclass>
+</osmatch>
+<osmatch name="Cisco Aironet 3800-series WAP" accuracy="94" line="16838">
+<osclass type="WAP" vendor="Cisco" osfamily="embedded" accuracy="94"/>
+</osmatch>
+<osmatch name="Synology RT1900ac router" accuracy="94" line="108595">
+<osclass type="router" vendor="Synology" osfamily="embedded" accuracy="94"><cpe>cpe:/h:synology:rt1900ac</cpe></osclass>
+</osmatch>
+<osmatch name="Microsoft Windows 2000 SP4" accuracy="93" line="77178">
+<osclass type="general purpose" vendor="Microsoft" osfamily="Windows" osgen="2000" accuracy="93"><cpe>cpe:/o:microsoft:windows_2000::sp4</cpe></osclass>
+</osmatch>
+<osmatch name="Microsoft Windows Server 2003 SP2" accuracy="93" line="79591">
+<osclass type="general purpose" vendor="Microsoft" osfamily="Windows" osgen="2003" accuracy="93"><cpe>cpe:/o:microsoft:windows_server_2003::sp2</cpe></osclass>
+</osmatch>
+<osmatch name="Bluebottle OS" accuracy="87" line="26405">
+<osclass type="general purpose" vendor="ETH Zurich" osfamily="Bluebottle" accuracy="87"><cpe>cpe:/o:ethzurich:bluebottle</cpe></osclass>
+</osmatch>
+<osmatch name="Tibbo DS10xx serial controller, V3.34" accuracy="86" line="109361">
+<osclass type="specialized" vendor="Tibbo" osfamily="embedded" accuracy="86"/>
+</osmatch>
+</os>
+<times srtt="214216" rttvar="105729" to="637132"/>
+</host>
+<runstats><finished time="1767020263" timestr="Mon Dec 29 20:27:43 2025" summary="Nmap done at Mon Dec 29 20:27:43 2025; 1 IP address (1 host up) scanned in 119.83 seconds" elapsed="119.83" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

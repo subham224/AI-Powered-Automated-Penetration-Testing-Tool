@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Mon Dec 29 20:28:16 2025 as: /usr/lib/nmap/nmap -&#45;privileged -sO -&#45;max-retries 3 -iL scans/targets.txt -oX scans/nmap3_ip_protocol_light.xml -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sO -&#45;max-retries 3 -iL scans/targets.txt -oX scans/nmap3_ip_protocol_light.xml" start="1767020296" startstr="Mon Dec 29 20:28:16 2025" version="7.95" xmloutputversion="1.05">
+<scaninfo type="ipproto" protocol="ip" numservices="256" services="0-255"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="104.21.6.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1767020296" endtime="1767020302"><status state="up" reason="reset" reason_ttl="251"/>
+<address addr="104.21.6.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="open|filtered" count="254">
+<extrareasons reason="no-response" count="254" proto="n/a" ports="0,2-5,7-255"/>
+</extraports>
+<port protocol="ip" portid="1"><state state="open" reason="echo-reply" reason_ttl="51"/>
+<service name="icmp" conf="8" method="table"/></port>
+<port protocol="ip" portid="6"><state state="open" reason="proto-response" reason_ttl="251"/>
+<service name="tcp" conf="8" method="table"/></port>
+</ports>
+<times srtt="36928" rttvar="37517" to="186996"/>
+</host>
+<runstats><finished time="1767020302" timestr="Mon Dec 29 20:28:22 2025" summary="Nmap done at Mon Dec 29 20:28:22 2025; 1 IP address (1 host up) scanned in 6.02 seconds" elapsed="6.02" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

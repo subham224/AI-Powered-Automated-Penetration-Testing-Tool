@@ -1,0 +1,9 @@
+www
+mail
+dev
+test
+admin
+api
+blog
+shop
+vpn

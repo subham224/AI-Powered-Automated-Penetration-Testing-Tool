@@ -1,0 +1,13 @@
+1. Start
+2. Accept URL from user (It can be either Http/s)
+3. Pass that URL to Whatweb to find responsiveness of website and details like http response status, server origin, frontend techstack like html version, js version etc.
+4. Now pass the same user given URL to Harvester and Gobuster commands’ wildcard field.
+5. Due to step-4, we will be able to find sub-domains, associated ips and hidden directories (if any).
+6. Filter the above output by removing any unnecessary fields and create Targets.txt file. Targets.txt would contain enumerated sub-domains and associated ips. 
+7. Now trigger the nmap tool’s commands (for light scan ignore -vuln, -vulners command). Input to the commands is the Targets.txt file. 
+8. Data gathered in step-7 is filtered and only necessary details like port number, port state, services on that port, os details, cipher details, etc are sent to the ui for display. Parallelly, cipher details are sent to xAI too for fetching vulnerability and remediation data (if any). 
+9. The user given URL (in light scan) and top 15 sub-domains, ips (for deep scan) are inputted sequentially to wapiti to detect vulnerabilities related to shellshock, stored xss, security of http headers, security of cookies, missing csrf tokens, etc. 
+10. The user given URL and enumerated hidden directories in step-4 (for light scan), user given URL and enumerated hidden directories in step-4 and top 15 sub-domains, ips (for deep scan) are inputted to skipfish to detect vulnerabilities related to webpage like external embeddings found, csps not set, various probable problem indicating http status codes like 3xx, 4xx, 5xx, etc. Skipfish uses recursive crawling and dictionary-based probes upto a particular depth to build a sitemap of the target site, which is then annotated with the results of security checks. Recursive check is DFS upto a defined depth. In cases of Host-Based Throttling, BFS will be followed to not trigger DoS warnings or false-positives. 
+11. Vulnerability related data gathered in step-9, 10 is now filtered for necessary fields and then passed on to xAI to get the details like vulnerability description, vulnerability’s impact and its possible remediation. Output from xAI is written to a json file. 
+12. Data like Primary Regional IP address, sub-domains, secondary/other regional ip addresses, ports and services, states of ports,  responsiveness of ports, cipher details and its associated vulnerabilities and remediation, other web related vulnerabilities, their description, impact and possible remediation data is sent to frontend for displaying in appropriate manner. 
+13. Stop
